@@ -1,7 +1,7 @@
 # Wine_ex
 EX是代表Extreme的版本，這版本是Wine_DLL_Installer_GUI, ZiPatch_gui_python 和 Gal_fix_helper的整合版本。
 
-<img width="1684" height="981" alt="image" src="https://github.com/user-attachments/assets/0732e76d-14cb-4c95-adee-4684b94a5f73" />
+<img width="1280" height="800" alt="screenshot (1)" src="https://github.com/user-attachments/assets/5a659e5f-0b38-4006-ad0f-33351a19a4f3" />
 
 # 該版本的出現，意味著以後會集中在這個項目的更新，同時以便各位更容易做對遊戲做修正。
 
